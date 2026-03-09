@@ -45,7 +45,8 @@ describe('QA Challenge - Faculdade Exemplo - Site', () => {
     cy.get('a[href*="facebook.com/CanalRubeus"]').should('exist');
     cy.get('a[href*="instagram.com/canalrubeus"]').should('exist');
     cy.get('a[href*="linkedin.com/company/rubeus"]').should('exist');
-    cy.get('a[href*="tiktok.com/@rubeusoficial"]').should('exist');
+    cy.get('a[href*="youtube.com/@Rubeus"]').should('exist');
+    cy.get('a[href*="x.com/CanalRubeus"]').should('exist');
   });
 
   it('CT07 - Course cards CTA buttons should have an href for navigation', () => {
